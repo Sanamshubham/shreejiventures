@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  // Configured for: github.com/Sanamshubham/shreejiventures
-  base: '/shreejiventures/',
+  // base: '/' for Vercel, '/shreejiventures/' for GitHub Pages
+  base: '/',
   server: {
     port: 5173,
     host: '0.0.0.0'
